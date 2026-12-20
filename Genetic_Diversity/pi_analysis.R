@@ -27,6 +27,7 @@ pi.chrom14 <- read.table("Pi/Chrom_Pi/101525_chr14_SNP.windowed.pi", sep = '\t',
 pi.chrom15 <- read.table("Pi/Chrom_Pi/101525_chr15_SNP.windowed.pi", sep = '\t', header = TRUE)
 pi.chrom16 <- read.table("Pi/Chrom_Pi/101525_chr16_SNP.windowed.pi", sep = '\t', header = TRUE)
 
+# Claudia theme taken from Martin et al. https://doi.org/10.5061/dryad.ksn02v75k
 theme_claudia <- function(addlegend = FALSE)
 {
   theme_bw()+
